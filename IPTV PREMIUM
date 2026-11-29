@@ -125,6 +125,10 @@ https://live20.bozztv.com/giatv/giatv-sinemanila/sinemanila/playlist.m3u8
 #EXTINF:-1 tvg-id="1086" tvg-logo="https://i.imgur.com/DZyMRLe.jpeg" group-title="Local Channels 🇵🇭",Star Movies FHD
 http://93.119.105.61:80/play/live.php?mac=00:1A:79:79:d3:51&stream=441217&extension=ts&play_token=GvUETavQFI&sn2=
 
+#EXTINF:-1 tvg-id="starmoviesselect.jio" tvg-name="Star Movies Select HD" tvg-logo="https://github.com/djdoolky76/tv-channel-logos/blob/main/countries/india/star-movies-select-hd-in.png?raw=true" group-title="Local Channels 🇵🇭",Star Movies Select HD
+https://p4kp.rjmbts.workers.dev/353.m3u8
+http://103.185.24.134:3001/STAR-MOVIES-SEL-HD/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="tapsilog" tvg-logo="https://i.imgur.com/MnCnzSE.jpeg" group-logo="https://i.imgur.com/IV8omb6.jpeg" group-title="Local Channels 🇵🇭",Tapsilog
 http://cdn2.djdoolky76.com/blast/300024.m3u8
 
@@ -226,6 +230,19 @@ https://linear-59.frequency.stream/dist/xumo/59/hls/master/playlist_1920x1080.m3
 
 #EXTINF:-52 tvg-id="Cg.Hbohd.ph" tvg-logo="https://i.imgur.com/pa2SF5Z.png" group-logo="https://i.imgur.com/7rENkRg.png" group-title="Movie Channels",HBO
 http://136.239.158.10:6610/001/2/ch00000090990000001065/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BosKg8aLji3LHWqHUI%2FwQyJytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001085&contentid=ch00000000000000001085&videoid=ch00000090990000001065&recommendtype=0&userid=1362658369654&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=UVJL5F87UVBXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+
+#EXTINF:-1 tvg-id="414.astro" group-title="Movie Channels" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Family.png", HBO Family
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=07b138f30ad3441ca5a2f476e550af25:826ee4deef4b45cfafd5f79a591b15c6
+#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd
+
+#EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch115_170_122" group-title="Movie Channels", HBO Hits
+http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
+
+#EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch115_170_122" group-title="Movie Channels", HBO Signature
+http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
 
 #EXTINF:-1 tvg-id="" tvg-name="USA: Lifetime Movies" tvg-logo="http://pro.netmos.ovh:7355/images/bf228a6bc9decc173792f670b37dfe09.jpg" group-title="Movie Channels",USA: Lifetime Movies
 http://pro.netmos.ovh:7355/live/PR3378681185711/8304942028140/239186.ts
