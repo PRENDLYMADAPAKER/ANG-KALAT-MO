@@ -1,54 +1,30 @@
 #EXTM3U
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz, https://raw.githubusercontent.com/dbghelp/mewatch-EPG/refs/heads/main/mewatch.xml,https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml,https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml" refresh="3600"
 
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 1
-https://admin2.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 2
-https://messi.damitv.st/live-hls/channel/nba/2026-12-13/bos-bkn/playlist.m3u8?tk=dp2YoZLqZ6Ymzhwtp9u2XA&e=1797239347
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 3
-https://marshmesh.s3.us-west-2.amazonaws.com/nets_1080p30.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 4
-https://red.halombarat2.space/playlist/62573/a.polar3.ir/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 5
-https://red.halombarat5.space/playlist/62580/a.ayar6.ir/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 6
-https://pl.pourtoi8.space/playlist/62587/a.gzebrag.ir/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 7
-https://candyshop.st/live3/F41/index.m3u8?st=d2t8gezlCAT4DEWazeFTUw&e=1797204420
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 8
-https://marshmesh.s3.us-west-2.amazonaws.com/nets_720p30.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 9
-https://messi.damitv.st/live-hls/channel/nba/2026-12-13/bos-bkn_540p/playlist.m3u8?tk=dp2YoZLqZ6Ymzhwtp9u2XA&e=1797239347
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 10
-https://saltext.ch:8443/s/acIVIYyIYsoRFHZkErNlxA/1797214135/Celtics/index.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Celtics • 12/14 | 4:00 AM 11
-https://marshmesh.s3.us-west-2.amazonaws.com/nets_480p30.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Thunder vs Raptors • 12/14 | 4:30 AM 1
-https://admin2.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Thunder vs Raptors • 12/14 | 4:30 AM 2
-https://messi.damitv.st/live-hls/channel/nba/2026-12-13/tor-okc/playlist.m3u8?tk=dp2YoZLqZ6Ymzhwtp9u2XA&e=1797239347
-#EXTINF:-1 group-title="NBA LIVE GAMES", Thunder vs Raptors • 12/14 | 4:30 AM 3
-https://pl.playlist5.space/playlist/62576/a.newvegan48.space/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Thunder vs Raptors • 12/14 | 4:30 AM 4
-https://pl.newvegan3.space/playlist/62581/a.flight7.ir/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Thunder vs Raptors • 12/14 | 4:30 AM 5
-https://candyshop.st/live3/F42/index.m3u8?st=xpOuUtKacsFbDRBoyL-I9g&e=1797206219
-#EXTINF:-1 group-title="NBA LIVE GAMES", Thunder vs Raptors • 12/14 | 4:30 AM 6
-https://messi.damitv.st/live-hls/channel/nba/2026-12-13/tor-okc_540p/playlist.m3u8?tk=dp2YoZLqZ6Ymzhwtp9u2XA&e=1797239347
-#EXTINF:-1 group-title="NBA LIVE GAMES", Thunder vs Raptors • 12/14 | 4:30 AM 7
-https://saltext.ch:8443/s/GsuYJ3QLEW3ZoMxpzcZAVA/1797215588/Raptors/index.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Pistons • 12/14 | 6:00 AM 1
-https://messi.damitv.st/live-hls/channel/nba/2026-12-13/det-ind/playlist.m3u8?tk=dp2YoZLqZ6Ymzhwtp9u2XA&e=1797239347
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Pistons • 12/14 | 6:00 AM 2
-https://messi.damitv.st/live-hls/channel/nba/2026-12-13/det-ind_540p/playlist.m3u8?tk=dp2YoZLqZ6Ymzhwtp9u2XA&e=1797239347
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Pistons • 12/14 | 6:00 AM 3
-https://admin2.formaturamaxi.com.br/nba3.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Bulls vs Rockets • 12/14 | 7:00 AM 1
-https://admin2.formaturamaxi.com.br/nba4.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Spurs vs Clippers • 12/14 | 8:00 AM 1
-https://admin2.formaturamaxi.com.br/mlb10.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Kings vs Pelicans • 12/14 | 10:00 AM 1
+https://red.halombarat2.space/playlist/62617/a.blame1.ir/caxi
+#EXTINF:-1 group-title="NBA LIVE GAMES", Hornets vs Raptors • 12/15 | 8:00 AM 1
+https://admin2.formaturamaxi.com.br/nba.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Magic vs 76ers • 12/15 | 8:00 AM 1
+https://tedesco.formaturamaxi.com.br/nba3.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Pistons vs Nets • 12/15 | 8:00 AM 1
+https://admin2.formaturamaxi.com.br/nba2.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Celtics vs Wizards • 12/15 | 8:30 AM 1
+https://tedesco.formaturamaxi.com.br/nba4.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Bulls vs Heat • 12/15 | 9:00 AM 1
+https://admin2.formaturamaxi.com.br/nba5.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Grizzlies vs Warriors • 12/15 | 9:00 AM 1
+https://admin2.formaturamaxi.com.br/nba7.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Mavericks vs Bucks • 12/15 | 9:00 AM 1
 https://admin2.formaturamaxi.com.br/nba6.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Rockets vs Knicks • 12/15 | 9:30 AM 1
+https://tedesco.formaturamaxi.com.br/nba8.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Jazz vs Timberwolves • 12/15 | 10:00 AM 1
+https://admin2.formaturamaxi.com.br/nba10.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Suns vs Hawks • 12/15 | 10:00 AM 1
+https://temp.formaturamaxi.com.br/nba9.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Lakers vs Pelicans • 12/15 | 11:00 AM 1
+https://admin2.formaturamaxi.com.br/nba11.m3u8
 
 #EXTINF:-1 tvg-id="Cgnl.Nba.ph" tvg-logo="https://i.imgur.com/RcxNoIC.png" group-title="NBA CHANNEL🏀",NBA TV Philippines
 #KODIPROP:inputstreamaddon=inputstream.adaptive
