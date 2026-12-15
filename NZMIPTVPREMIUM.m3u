@@ -1,29 +1,37 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz, https://raw.githubusercontent.com/dbghelp/mewatch-EPG/refs/heads/main/mewatch.xml, https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml, https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml, https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl_epg.xml, https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz, https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz, https://raw.githubusercontent.com/BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml"
 
-#EXTINF:-1 group-title="NBA LIVE GAMES", Kings vs Pelicans • 12/14 | 10:00 AM 1
-https://red.halombarat2.space/playlist/62617/a.blame1.ir/caxi
 #EXTINF:-1 group-title="NBA LIVE GAMES", Hornets vs Raptors • 12/15 | 8:00 AM 1
-https://admin2.formaturamaxi.com.br/nba.m3u8
+https://tedesco.formaturamaxi.com.br/nba.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Magic vs 76ers • 12/15 | 8:00 AM 1
-https://tedesco.formaturamaxi.com.br/nba3.m3u8
+https://admin2.formaturamaxi.com.br/nba3.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Pistons vs Nets • 12/15 | 8:00 AM 1
-https://admin2.formaturamaxi.com.br/nba2.m3u8
+https://tedesco.formaturamaxi.com.br/nba2.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Celtics vs Wizards • 12/15 | 8:30 AM 1
-https://tedesco.formaturamaxi.com.br/nba4.m3u8
+https://admin2.formaturamaxi.com.br/nba4.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Bulls vs Heat • 12/15 | 9:00 AM 1
-https://admin2.formaturamaxi.com.br/nba5.m3u8
+https://tedesco.formaturamaxi.com.br/nba5.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Grizzlies vs Warriors • 12/15 | 9:00 AM 1
 https://admin2.formaturamaxi.com.br/nba7.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Mavericks vs Bucks • 12/15 | 9:00 AM 1
 https://admin2.formaturamaxi.com.br/nba6.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Rockets vs Knicks • 12/15 | 9:30 AM 1
-https://tedesco.formaturamaxi.com.br/nba8.m3u8
+https://admin2.formaturamaxi.com.br/nba8.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Jazz vs Timberwolves • 12/15 | 10:00 AM 1
-https://admin2.formaturamaxi.com.br/nba10.m3u8
+https://tedesco.formaturamaxi.com.br/nba10.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Suns vs Hawks • 12/15 | 10:00 AM 1
-https://temp.formaturamaxi.com.br/nba9.m3u8
+https://admin2.formaturamaxi.com.br/nba9.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Lakers vs Pelicans • 12/15 | 11:00 AM 1
 https://admin2.formaturamaxi.com.br/nba11.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Lakers vs Pelicans • 12/15 | 11:00 AM 2
+https://tulethread.s3.eu-west-3.amazonaws.com/lakers_1080p30.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Lakers vs Pelicans • 12/15 | 11:00 AM 3
+https://tulethread.s3.eu-west-3.amazonaws.com/lakers_720p30.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Lakers vs Pelicans • 12/15 | 11:00 AM 4
+https://tulethread.s3.eu-west-3.amazonaws.com/lakers_480p30.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Cavaliers vs Spurs • 12/16 | 9:00 AM 1
+http://127.0.0.1/no-stream
+#EXTINF:-1 group-title="NBA LIVE GAMES", Blazers vs Nuggets • 12/16 | 12:00 PM 1
+http://127.0.0.1/no-stream
 
 #EXTINF:-1 tvg-id="Cgnl.Nba.ph" tvg-logo="https://i.imgur.com/RcxNoIC.png" group-title="NBA CHANNEL🏀",NBA TV Philippines
 #KODIPROP:inputstreamaddon=inputstream.adaptive
