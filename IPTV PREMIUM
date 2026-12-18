@@ -1,36 +1,30 @@
 #EXTM3U
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz, https://raw.githubusercontent.com/dbghelp/mewatch-EPG/refs/heads/main/mewatch.xml,https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml,https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml" refresh="3600"
 
-#EXTINF:-1 group-title="NBA LIVE GAMES", 76ers vs Mavericks • 12/18 | 8:00 AM 1
-https://full90.org/selfhost/cdn/s-f86944a90dda30bac828.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", 76ers vs Mavericks • 12/18 | 8:00 AM 2
-https://full90.org/selfhost/cdn/s-f35e0f97ae75c8883e4d.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", 76ers vs Mavericks • 12/18 | 8:00 AM 3
-https://messi.damitv.st/live-hls/channel/nba/2026-12-17/dal-phi/playlist.m3u8?tk=433w30nb3w6FEeVvB15jDw&e=1797597547
-#EXTINF:-1 group-title="NBA LIVE GAMES", 76ers vs Mavericks • 12/18 | 8:00 AM 4
-https://admin2.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", 76ers vs Mavericks • 12/18 | 8:00 AM 5
-https://full90.org/selfhost/cdn/s-f23b285b3d3513320784.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", 76ers vs Mavericks • 12/18 | 8:00 AM 6
-https://messi.damitv.st/live-hls/channel/nba/2026-12-17/dal-phi_540p/playlist.m3u8?tk=433w30nb3w6FEeVvB15jDw&e=1797597547
-#EXTINF:-1 group-title="NBA LIVE GAMES", 76ers vs Mavericks • 12/18 | 8:00 AM 7
-https://messi.damitv.st/live-hls/channel/nba/2026-12-17/dal-phi/away_540p/playlist.m3u8?tk=433w30nb3w6FEeVvB15jDw&e=1797597547
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Blazers • 12/18 | 8:00 AM 1
+#EXTINF:-1 group-title="NBA LIVE GAMES", Hornets vs Thunder • 12/19 | 8:00 AM 1
 https://admin2.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Blazers • 12/18 | 8:00 AM 2
-https://full90.org/selfhost/cdn/s-e183caf9f8d4f5fe4819.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Blazers • 12/18 | 8:00 AM 3
-https://full90.org/selfhost/cdn/s-202814d944f078788e46.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Blazers • 12/18 | 8:00 AM 4
-https://full90.org/selfhost/cdn/s-67a05b326f0f3b704c18.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Blazers • 12/18 | 8:00 AM 5
-https://messi.damitv.st/live-hls/channel/nba/2026-12-17/por-ind/playlist.m3u8?tk=77z5fUVUfJzj4hbLgjulJA&e=1797597549
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Blazers • 12/18 | 8:00 AM 6
-https://messi.damitv.st/live-hls/channel/nba/2026-12-17/por-ind_540p/playlist.m3u8?tk=433w30nb3w6FEeVvB15jDw&e=1797597547
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pacers vs Blazers • 12/18 | 8:00 AM 7
-https://messi.damitv.st/live-hls/channel/nba/2026-12-17/por-ind/away_540p/playlist.m3u8?tk=Hi_YJjWxtAz3BHxBjdWY4Q&e=1797597548
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nuggets vs Hawks • 12/18 | 10:00 AM 1
+#EXTINF:-1 group-title="NBA LIVE GAMES", Raptors vs Warriors • 12/19 | 8:00 AM 1
 https://admin2.formaturamaxi.com.br/nba3.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Wizards vs Knicks • 12/19 | 8:00 AM 1
+https://admin2.formaturamaxi.com.br/nba2.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Celtics vs Jazz • 12/19 | 8:30 AM 1
+https://admin2.formaturamaxi.com.br/nba4.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Magic • 12/19 | 8:30 AM 1
+https://admin2.formaturamaxi.com.br/nba5.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Pistons vs Cavaliers • 12/19 | 8:30 AM 1
+https://admin2.formaturamaxi.com.br/nba6.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Bucks vs Suns • 12/19 | 9:00 AM 1
+https://admin2.formaturamaxi.com.br/nba9.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Grizzlies vs Rockets • 12/19 | 9:00 AM 1
+https://admin2.formaturamaxi.com.br/nba8.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Heat vs Clippers • 12/19 | 9:00 AM 1
+https://admin2.formaturamaxi.com.br/nba7.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Pelicans vs Kings • 12/19 | 9:00 AM 1
+https://admin2.formaturamaxi.com.br/nba11.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Spurs vs Bulls • 12/19 | 9:00 AM 1
+https://admin.formaturamaxi.com.br/nba12.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Timberwolves vs Lakers • 12/19 | 9:00 AM 1
+https://admin2.formaturamaxi.com.br/nba10.m3u8
 
 #EXTINF:-1 tvg-id="Cgnl.Nba.ph" tvg-logo="https://i.imgur.com/RcxNoIC.png" group-title="NBA CHANNEL🏀",NBA TV Philippines
 #KODIPROP:inputstreamaddon=inputstream.adaptive
