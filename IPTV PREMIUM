@@ -2,23 +2,51 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz, https://raw.githubusercontent.com/dbghelp/mewatch-EPG/refs/heads/main/mewatch.xml,https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml,https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml" refresh="3600"
 
 #EXTINF:-1 group-title="NBA LIVE GAMES", Hornets vs Thunder • 12/19 | 8:00 AM 1
-https://admin2.formaturamaxi.com.br/nba.m3u8
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/okc-cha/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
+#EXTINF:-1 group-title="NBA LIVE GAMES", Hornets vs Thunder • 12/19 | 8:00 AM 2
+https://admin.formaturamaxi.com.br/nba.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Hornets vs Thunder • 12/19 | 8:00 AM 3
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/okc-cha_540p/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
+#EXTINF:-1 group-title="NBA LIVE GAMES", Hornets vs Thunder • 12/19 | 8:00 AM 4
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/okc-cha/away_540p/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
 #EXTINF:-1 group-title="NBA LIVE GAMES", Raptors vs Warriors • 12/19 | 8:00 AM 1
 https://admin2.formaturamaxi.com.br/nba3.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Raptors vs Warriors • 12/19 | 8:00 AM 2
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/gs-tor/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
+#EXTINF:-1 group-title="NBA LIVE GAMES", Raptors vs Warriors • 12/19 | 8:00 AM 3
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/gs-tor_540p/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
 #EXTINF:-1 group-title="NBA LIVE GAMES", Wizards vs Knicks • 12/19 | 8:00 AM 1
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/ny-wsh/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
+#EXTINF:-1 group-title="NBA LIVE GAMES", Wizards vs Knicks • 12/19 | 8:00 AM 2
 https://admin2.formaturamaxi.com.br/nba2.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Wizards vs Knicks • 12/19 | 8:00 AM 3
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/ny-wsh_540p/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
 #EXTINF:-1 group-title="NBA LIVE GAMES", Celtics vs Jazz • 12/19 | 8:30 AM 1
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/utah-bos/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
+#EXTINF:-1 group-title="NBA LIVE GAMES", Celtics vs Jazz • 12/19 | 8:30 AM 2
 https://admin2.formaturamaxi.com.br/nba4.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Celtics vs Jazz • 12/19 | 8:30 AM 3
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/utah-bos_540p/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
+#EXTINF:-1 group-title="NBA LIVE GAMES", Celtics vs Jazz • 12/19 | 8:30 AM 4
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/utah-bos/away_540p/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
 #EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Magic • 12/19 | 8:30 AM 1
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/orl-bkn/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
+#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Magic • 12/19 | 8:30 AM 2
 https://admin2.formaturamaxi.com.br/nba5.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Nets vs Magic • 12/19 | 8:30 AM 3
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/orl-bkn_540p/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
 #EXTINF:-1 group-title="NBA LIVE GAMES", Pistons vs Cavaliers • 12/19 | 8:30 AM 1
 https://admin2.formaturamaxi.com.br/nba6.m3u8
+#EXTINF:-1 group-title="NBA LIVE GAMES", Pistons vs Cavaliers • 12/19 | 8:30 AM 2
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/cle-det/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
+#EXTINF:-1 group-title="NBA LIVE GAMES", Pistons vs Cavaliers • 12/19 | 8:30 AM 3
+https://messi.damitv.st/live-hls/channel/nba/2026-12-18/cle-det_540p/playlist.m3u8?tk=OebRdjk1-C7E_XQvJAdARQ&e=1797680349
 #EXTINF:-1 group-title="NBA LIVE GAMES", Bucks vs Suns • 12/19 | 9:00 AM 1
 https://admin2.formaturamaxi.com.br/nba9.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Grizzlies vs Rockets • 12/19 | 9:00 AM 1
 https://admin2.formaturamaxi.com.br/nba8.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Heat vs Clippers • 12/19 | 9:00 AM 1
-https://admin2.formaturamaxi.com.br/nba7.m3u8
+https://admin.formaturamaxi.com.br/nba7.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Pelicans vs Kings • 12/19 | 9:00 AM 1
 https://admin2.formaturamaxi.com.br/nba11.m3u8
 #EXTINF:-1 group-title="NBA LIVE GAMES", Spurs vs Bulls • 12/19 | 9:00 AM 1
