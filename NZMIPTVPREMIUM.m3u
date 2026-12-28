@@ -1,52 +1,60 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz, https://raw.githubusercontent.com/dbghelp/mewatch-EPG/refs/heads/main/mewatch.xml, https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml, https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml, https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl_epg.xml, https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz, https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz, https://raw.githubusercontent.com/BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml"
 
-#EXTINF:-1 group-title="NBA LIVE GAMES", Rockets vs Thunder • 12/28 | 4:30 AM 1
+#EXTINF:-1, Rockets vs Thunder • 12/28 | 4:30 AM 1
 https://admin2.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Cavaliers vs Wizards • 12/28 | 7:00 AM 1
+#EXTINF:-1, Cavaliers vs Wizards • 12/28 | 7:00 AM 1
 https://admin2.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Cavaliers vs Wizards • 12/28 | 7:00 AM 2
+#EXTINF:-1, Cavaliers vs Wizards • 12/28 | 7:00 AM 2
 https://full90.org/selfhost/cdn/s-cb995649ae3fd5d84a68.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Cavaliers vs Wizards • 12/28 | 7:00 AM 3
-https://pl.fatigue7.space/playlist/63508/a.howpoor18.site/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Heat vs Hornets • 12/28 | 7:00 AM 1
+#EXTINF:-1, Cavaliers vs Wizards • 12/28 | 7:00 AM 3
+https://full90.org/selfhost/cdn/s-4ea6263574f6a8b8c8b1.m3u8?cdn=1
+#EXTINF:-1, Cavaliers vs Wizards • 12/28 | 7:00 AM 4
+https://red.backstore2.space/playlist/63508/a.howpoor18.site/caxi
+#EXTINF:-1, Heat vs Hornets • 12/28 | 7:00 AM 1
 https://admin2.formaturamaxi.com.br/nba3.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Heat vs Hornets • 12/28 | 7:00 AM 2
+#EXTINF:-1, Heat vs Hornets • 12/28 | 7:00 AM 2
 https://full90.org/selfhost/cdn/s-002337d549581cbb761c.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Heat vs Hornets • 12/28 | 7:00 AM 3
+#EXTINF:-1, Heat vs Hornets • 12/28 | 7:00 AM 3
 https://full90.org/selfhost/cdn/s-b67bc0fa984f494c5601.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Heat vs Hornets • 12/28 | 7:00 AM 4
-https://pl.fatigue7.space/playlist/63507/a.sushi6.site/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Kings vs Jazz • 12/28 | 7:00 AM 1
+#EXTINF:-1, Heat vs Hornets • 12/28 | 7:00 AM 4
+https://pl.newvegan3.space/playlist/63507/a.comme5.site/caxi
+#EXTINF:-1, Kings vs Jazz • 12/28 | 7:00 AM 1
 https://admin2.formaturamaxi.com.br/nba6.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Kings vs Jazz • 12/28 | 7:00 AM 2
-https://full90.org/selfhost/cdn/s-35731415be2e0541b15b.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Kings vs Jazz • 12/28 | 7:00 AM 3
-https://pl.newvegan3.space/playlist/63509/a.ayar6.ir/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Knicks vs Nets • 12/28 | 7:00 AM 1
+#EXTINF:-1, Kings vs Jazz • 12/28 | 7:00 AM 2
+https://pl.demain4.space/playlist/63509/a.sadly19.site/caxi
+#EXTINF:-1, Knicks vs Nets • 12/28 | 7:00 AM 1
 https://admin2.formaturamaxi.com.br/nba4.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Knicks vs Nets • 12/28 | 7:00 AM 2
+#EXTINF:-1, Knicks vs Nets • 12/28 | 7:00 AM 2
 https://full90.org/selfhost/cdn/s-53d34c18d17a94611ada.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Knicks vs Nets • 12/28 | 7:00 AM 3
+#EXTINF:-1, Knicks vs Nets • 12/28 | 7:00 AM 3
 https://full90.org/selfhost/cdn/s-9c6a462516673e4fadf0.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Knicks vs Nets • 12/28 | 7:00 AM 4
-https://red.backstore2.space/playlist/63510/a.bise9.site/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Magic vs Bucks • 12/28 | 7:00 AM 1
+#EXTINF:-1, Knicks vs Nets • 12/28 | 7:00 AM 4
+https://pl.playlist3.space/playlist/63510/a.gummy13.ir/caxi
+#EXTINF:-1, Knicks vs Nets • 12/28 | 7:00 AM 5
+https://red.backstore2.space/playlist/63519/a.cyan10.ir/caxi
+#EXTINF:-1, Magic vs Bucks • 12/28 | 7:00 AM 1
 https://admin2.formaturamaxi.com.br/nba5.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Magic vs Bucks • 12/28 | 7:00 AM 2
-https://full90.org/selfhost/cdn/s-079c5fea5eb516450ef2.m3u8?cdn=1
-#EXTINF:-1 group-title="NBA LIVE GAMES", Magic vs Bucks • 12/28 | 7:00 AM 3
-https://pl.novemberalpha8.space/playlist/63506/a.vivori2.site/caxi
-#EXTINF:-1 group-title="NBA LIVE GAMES", Pistons vs Blazers • 12/28 | 8:00 AM 1
+#EXTINF:-1, Magic vs Bucks • 12/28 | 7:00 AM 2
+https://red.halombarat2.space/playlist/63506/a.vivori2.site/caxi
+#EXTINF:-1, Pistons vs Blazers • 12/28 | 8:00 AM 1
 https://admin2.formaturamaxi.com.br/nba7.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Spurs vs Hawks • 12/28 | 8:00 AM 1
+#EXTINF:-1, Pistons vs Blazers • 12/28 | 8:00 AM 2
+https://full90.org/selfhost/cdn/s-4f4e907543a88299e66d.m3u8?cdn=1
+#EXTINF:-1, Pistons vs Blazers • 12/28 | 8:00 AM 3
+https://pl.bonjour5.space/playlist/63514/a.giraf4.ir/caxi
+#EXTINF:-1, Spurs vs Hawks • 12/28 | 8:00 AM 1
 https://admin2.formaturamaxi.com.br/nba8.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Nuggets vs Pacers • 12/28 | 9:00 AM 1
+#EXTINF:-1, Spurs vs Hawks • 12/28 | 8:00 AM 2
+https://full90.org/selfhost/cdn/s-7ed8b7df225a34e881c7.m3u8?cdn=1
+#EXTINF:-1, Spurs vs Hawks • 12/28 | 8:00 AM 3
+https://red.halombarat2.space/playlist/63515/a.zalava7.ir/caxi
+#EXTINF:-1, Nuggets vs Pacers • 12/28 | 9:00 AM 1
 https://admin2.formaturamaxi.com.br/nba9.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Warriors vs Timberwolves • 12/28 | 9:30 AM 1
+#EXTINF:-1, Warriors vs Timberwolves • 12/28 | 9:30 AM 1
 https://admin2.formaturamaxi.com.br/nba10.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Clippers vs 76ers • 12/28 | 10:00 AM 1
+#EXTINF:-1, Clippers vs 76ers • 12/28 | 10:00 AM 1
 https://admin2.formaturamaxi.com.br/nba11.m3u8
-#EXTINF:-1 group-title="NBA LIVE GAMES", Lakers vs Grizzlies • 12/28 | 10:00 AM 1
+#EXTINF:-1, Lakers vs Grizzlies • 12/28 | 10:00 AM 1
 https://admin2.formaturamaxi.com.br/nba12.m3u8
 
 #EXTINF:-1 tvg-id="Cgnl.Nba.ph" tvg-logo="https://i.imgur.com/RcxNoIC.png" group-title="NBA CHANNEL🏀",NBA TV Philippines
